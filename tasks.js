@@ -6,3 +6,7 @@ const tasks = [
 function addTask(title) {
   tasks.push({ title, done: false });
 }
+
+function remaining() {
+  return tasks.filter(t => !t.done).length;
+}
