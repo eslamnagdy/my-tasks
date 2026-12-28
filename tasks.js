@@ -8,7 +8,7 @@ function addTask(title) {
 }
 
 function remaining() {
-  return tasks.filter(t => !t.done).length;
+  return tasks.filter(t => t.done).length;
 }
 
 function render() {
