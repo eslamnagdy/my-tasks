@@ -10,3 +10,9 @@ function addTask(title) {
 function remaining() {
   return tasks.filter(t => !t.done).length;
 }
+
+function render() {
+  document.querySelector("#list").innerHTML =
+    tasks.map(t => `<li>${t.title}</li>`).join("");
+}
+if (typeof document !== "undefined") render();
