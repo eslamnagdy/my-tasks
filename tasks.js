@@ -16,3 +16,7 @@ function render() {
     tasks.map(t => `<li>${t.title}</li>`).join("");
 }
 if (typeof document !== "undefined") render();
+
+if (typeof module !== "undefined") {
+  module.exports = { addTask, remaining };
+}
